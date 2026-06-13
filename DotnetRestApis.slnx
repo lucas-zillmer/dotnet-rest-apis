@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CepApi/CepApi.csproj" />
+  <Project Path="TarefasApi/TarefasApi.csproj" />
+</Solution>
