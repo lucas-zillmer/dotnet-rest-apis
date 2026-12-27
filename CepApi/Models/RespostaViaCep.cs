@@ -52,7 +52,10 @@ public sealed class RespostaViaCep
 
     /// <summary>
     /// Indicador de erro. True se o CEP não foi encontrado.
+    /// O ViaCEP pode retornar este campo como string ("true"), então usamos um
+    /// conversor que aceita tanto booleano quanto string.
     /// </summary>
     [JsonPropertyName("erro")]
+    [JsonConverter(typeof(BooleanFlexivelConverter))]
     public bool Erro { get; set; }
 }
